@@ -2,7 +2,11 @@
 
 - add to itch.io
 
+- cron to auto-update web app nightly
+
 - build iOS app with Claude (consider legality of sprite distribution)
+
+- challenge poketuber/streamer outreach (focus on Dexelect as a challenge rather than a tool)
 
 - add support for:
   - Yellow
@@ -108,3 +112,6 @@ hms_needed_by:
 ```
 
 - location blacklist? e.g. safari zone in gen 1
+
+- add mid_game_heavy calc
+- for gen 3, see if shoal cave should actually just be 2 maps
